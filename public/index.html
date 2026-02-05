@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NEON DRIFT</title>
+    <meta name="description" content="Retro synthwave arcade runner." />
+    <link rel="stylesheet" href="/assets/game.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" aria-label="NEON DRIFT game canvas"></canvas>
+
+      <div id="hud" class="panel hidden">
+        <div class="row">
+          <div class="label">SCORE</div>
+          <div id="score" class="value">0</div>
+        </div>
+        <div class="row">
+          <div class="label">MULTI</div>
+          <div id="multi" class="value">x1</div>
+        </div>
+        <div class="row">
+          <button id="mute" class="btn small" type="button">SOUND: OFF</button>
+        </div>
+      </div>
+
+      <div id="menu" class="panel">
+        <h1>NEON DRIFT</h1>
+        <p class="sub">DODGE THE DRONES • COLLECT ORBS • SURVIVE THE SUNSET</p>
+        <div class="controls">
+          <div><span class="key">A</span>/<span class="key">D</span> or <span class="key">←</span>/<span class="key">→</span> move</div>
+          <div><span class="key">SPACE</span> boost (cooldown)</div>
+          <div>Touch: drag to move</div>
+        </div>
+        <div class="actions">
+          <button id="start" class="btn" type="button">START RUN</button>
+          <button id="toggleLeaderboard" class="btn ghost" type="button">LEADERBOARD</button>
+        </div>
+        <div id="menuLeaderboard" class="leaderboard hidden"></div>
+        <div class="hint">Tip: turn SOUND on after starting (browser autoplay rules).</div>
+      </div>
+
+      <div id="gameover" class="panel hidden">
+        <h2>RUN ENDED</h2>
+        <p class="sub">FINAL SCORE: <span id="finalScore">0</span></p>
+        <div class="submit">
+          <input id="name" class="input" maxlength="16" placeholder="YOUR NAME" autocomplete="off" />
+          <button id="submit" class="btn" type="button">SUBMIT</button>
+        </div>
+        <div class="actions">
+          <button id="restart" class="btn" type="button">RUN AGAIN</button>
+          <button id="backToMenu" class="btn ghost" type="button">MENU</button>
+        </div>
+        <div id="gameoverLeaderboard" class="leaderboard"></div>
+      </div>
+
+      <div id="toast" class="toast hidden"></div>
+    </div>
+
+    <script src="/assets/game.js"></script>
+  </body>
+</html>
+

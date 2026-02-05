@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+
+public/assets/game.js
+public/assets/game.js.map
+data/leaderboard.json
+
